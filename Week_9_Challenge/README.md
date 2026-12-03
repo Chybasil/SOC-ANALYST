@@ -7,7 +7,6 @@
 
 ## The advisory's indicators
 
-'''
 | Type | Indicator | Advisory's note |
 | --- | --- | --- |
 | Domain | `northwlnd-portal.example` | Phishing page imitating the Northwind portal (an "l" where the "i" should be) |
@@ -15,7 +14,6 @@
 | IP | `203.0.113.50` | Command-and-control server |
 | IP | `192.0.2.80` | Seen in the campaign, 𝐛𝐮𝐭 𝐢𝐭'𝐬 𝐚 𝐬𝐡𝐚𝐫𝐞𝐝 𝐜𝐨𝐧𝐭𝐞𝐧𝐭-𝐝𝐞𝐥𝐢𝐯𝐞𝐫𝐲 𝐚𝐝𝐝𝐫𝐞𝐬𝐬 𝐭𝐡𝐚𝐭 𝐡𝐨𝐬𝐭𝐬 𝐭𝐡𝐨𝐮𝐬𝐚𝐧𝐝𝐬 𝐨𝐟 𝐨𝐫𝐝𝐢𝐧𝐚𝐫𝐲 𝐰𝐞𝐛𝐬𝐢𝐭𝐞𝐬. 𝐋𝐨𝐰 𝐜𝐨𝐧𝐟𝐢𝐝𝐞𝐧𝐜𝐞. |
 | File (SHA-256) | `9f2c…a71e` (`Invoice𝑉𝑖𝑒𝑤𝑒𝑟.𝑒𝑥𝑒`) | 𝑇ℎ𝑒 𝑚𝑎𝑙𝑤𝑎𝑟𝑒 𝑑𝑟𝑜𝑝𝑝𝑒𝑟 |
-'''
 
 ### 𝑇ℎ𝑒 𝑎𝑑𝑣𝑖𝑠𝑜𝑟𝑦 𝑎𝑙𝑠𝑜 𝑠𝑎𝑦𝑠 𝑡ℎ𝑒 𝑚𝑎𝑙𝑤𝑎𝑟𝑒 "𝑐ℎ𝑒𝑐𝑘𝑠 𝑖𝑛 𝑤𝑖𝑡ℎ 𝑖𝑡𝑠 𝐶2 𝑠𝑒𝑟𝑣𝑒𝑟 𝑜𝑣𝑒𝑟 𝐻𝑇𝑇𝑃𝑆 𝐞𝐯𝐞𝐫𝐲 𝟑𝟎𝟎 𝐬𝐞𝐜𝐨𝐧𝐝𝐬"
 
@@ -29,7 +27,6 @@
 
 ### 𝐓𝐡𝐞 𝐧𝐢𝐧𝐞 𝐡𝐢𝐭𝐬
 
-'''
 | # | 𝐿𝑜𝑔 𝑠𝑜𝑢𝑟𝑐𝑒 | 𝐻𝑜𝑠𝑡 𝑜𝑟 𝑢𝑠𝑒𝑟 | 𝐼𝑛𝑑𝑖𝑐𝑎𝑡𝑜𝑟 𝑚𝑎𝑡𝑐ℎ𝑒𝑑 | 𝑊ℎ𝑎𝑡 𝑡ℎ𝑒 𝑙𝑜𝑔 𝑠ℎ𝑜𝑤𝑠 |
 | --- | --- | --- | --- | --- |
 | 1 | 𝐷𝑁𝑆 | `𝑁𝑊-𝑇𝐼𝑃-01` | `𝑐𝑑𝑛-𝑢𝑝𝑑𝑎𝑡𝑒-𝑠𝑦𝑛𝑐.𝑒𝑥𝑎𝑚𝑝𝑙𝑒` | 1 𝑙𝑜𝑜𝑘𝑢𝑝, 𝑡𝑜𝑑𝑎𝑦 09:02. 𝑇ℎ𝑒 𝑎𝑑𝑣𝑖𝑠𝑜𝑟𝑦 𝑎𝑟𝑟𝑖𝑣𝑒𝑑 𝑎𝑡 08:55 |
@@ -41,12 +38,11 @@
 | 7 | 𝐸𝐷𝑅 | `𝑁𝑊-𝐿𝑇-0522`, 𝑢𝑠𝑒𝑟 𝑑.𝑟𝑒𝑦𝑒𝑠 | 𝑆𝐻𝐴-256 𝑜𝑓 `𝐼𝑛𝑣𝑜𝑖𝑐𝑒Viewer.exe` | Thu 26 Nov 11:05: file saved to Downloads. EDR quarantined it before it ran |
 | 8 | DNS and proxy | `NW-LT-0440`, user m.santos | `cdn-update-sync.example`, resolving to `203.0.113.50` | Every 300 seconds since Fri 27 Nov 14:12, and still going (813 connections so far). EDR has raised no alerts on this laptop |
 | 9 | Email sandbox | `NW-SBX-01` | `cdn-update-sync.example` and `203.0.113.50` | Fri 27 Nov 14:05: opened an attachment from an email to m.santos. Verdict: malicious. Connections to both indicators seen |
-'''
 
 ### Deliverable 1 - Triaging all nine hits:
 
-'''
 | # | Source Hits | Triage Indication | Evidence |
+|---|---|---|---|
 | 1 | DNS | False Positive | It was a DNS lookup |
 | 2 | DNS | False Positive | It was a DNS lookup |
 | 3 | Proxy | False Positive | 192.0.2.80 is a shared content delivery address and EDR is not configured to catch |
@@ -56,7 +52,6 @@
 | 7 | EDR | Blocked | File hash has been blocked by EDR |
 | 8 | DNS and Proxy | Real | 813 connections and no alert was recorded shows that the C2 has been used on NW-LT-0440 |
 | 9 | Email sandbox | Real | Evidence shows the malicious attachment, and the connection was from NW-LT-0440 |
-'''
 
 
 ### Deliverable 2 - Containment Ranking:
