@@ -86,6 +86,7 @@ Reason – EDR searches for file hash only not network communication and it woul
 -	EDR quarantined the malicious file before running but failed to alert it on hit 8 C2 activity
 -	Immediate action requires endpoint isolation, email quarantine, session revocation and blocking confirmed malicious indicators
 -	We recommend strengthening email security, EDR/NDR behavioural detection and enforce phishing-resistant MFA
+-	And we should create awareness to examine URL links and make sure characters of an URL are correct
 
 ### Bonus: 
 -	What happened was the attacker used a phishing portal link to capture authentication information and triggered an MFA authentication request which he re-used to access authenticated account
