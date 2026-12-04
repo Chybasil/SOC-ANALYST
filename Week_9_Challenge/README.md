@@ -78,7 +78,7 @@ Reason – EDR searches for file hash only not network communication and it woul
 ### Deliverable 4 - The hunt:
 -	The hunt would be checking the processes that run every 300 seconds, unknown DNS and proxies, and network connections
 -	Expected false positive are – windows updates, antivirus/defenders, monitoring agents, scheduled tasks and cloud services
--	Reducing false positives includes – ensure normal network behaviour by dismissing unnecessary processes and correlating network connections with EDR
+-	Reducing false positives includes – ensure normal network behaviour by dismissing unnecessary processes and correlating network connections with [!TIP] EDR
 
 ### Deliverable 5 - Managers Update:
 -	This investigation explains a phishing campaign affecting 14 mailboxes and one user account was potentially compromised
