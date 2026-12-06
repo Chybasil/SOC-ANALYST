@@ -43,7 +43,7 @@
 
 | # | Source Hits | Triage Indication | Evidence |
 |---|---|---|---|
-| 1 | DNS | False Positive | It was a DNS lookup |
+| 1 | DNS | False Positive | DNS lookup from NW-TIP-01 notifying advisory detection at 08:55 |
 | 2 | DNS | False Positive | It was a DNS lookup |
 | 3 | Proxy | False Positive | 192.0.2.80 is a shared content delivery address and EDR is not configured to catch |
 | 4 | Email gateway | Real | Action required, 14 phishing emails with fake link imitating Northwind portal |
