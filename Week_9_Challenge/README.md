@@ -57,7 +57,7 @@
 ### Deliverable 2 - Containment Ranking:
 
 Rank 1:
--	Hit 9, Email sandbox from host NW-SBX-01 confirmed the malware attachment from the connection between cdn-update-sync-example and 203.0.113.50 originating from hit 8 that also connects to the account, m.santos
+-	Hit 8, Email sandbox from host NW-SBX-01 confirmed the malware attachment from the connection between cdn-update-sync-example and 203.0.113.50 originating from hit 8 that also connects to the account, m.santos
 -	First line of action is isolate NW-LT-0440, preserving DNS logs and correlate the proxy connection through EDR and investigate
 
 Rank 2:
