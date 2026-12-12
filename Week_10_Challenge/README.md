@@ -16,6 +16,7 @@ You're the on-call analyst. 𝐈𝐭'𝐬 𝟎𝟐:𝟐𝟎 𝐆𝐌𝐓 𝐨�
 - The Christmas 𝐜𝐡𝐚𝐧𝐠𝐞 𝐟𝐫𝐞𝐞𝐳𝐞 started on 1 December for routine changes. No admin work is scheduled tonight
 - The backup console is a web page on the internal network. Admins sign in to it with their normal accounts
 
+
 ### What happened in the last 90 minutes
 
 | # | Time | Source | What the log shows |
