@@ -69,6 +69,8 @@ You're the on-call analyst. 𝐈𝐭'𝐬 𝟎𝟐:𝟐𝟎 𝐆𝐌𝐓 𝐨�
 - Modification of backup retention policies to 0 days
 - Unauthorised modification of files, including changes to the `\\Billing’ folder files extension to .lck 
 
+#
+
 ### Bonus:
 
 -	The attacker went for backups before encryption to make recovery difficult
