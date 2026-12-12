@@ -38,12 +38,12 @@ You're the on-call analyst. 𝐈𝐭'𝐬 𝟎𝟐:𝟐𝟎 𝐆𝐌𝐓 𝐨�
 
 ### 1. Verdict:
 - The VPN log shows a.price account login from unknown place, this indicated account take over either brute-force attack because it is password only authentication and has no MFA
-- And evidence from row 5 shows the first Monday night of each month schedule job file backup was copied and a.price account logged in
-- I would classify this as a major security incident involving account compromise, lateral movement, data exfiltration and ransomware activity
+- And evidence from row 5 indicated the first Monday night of each month schedule job file backup was copied, row 6, and a.price account was used to log in to file server NW-FS-01\HR
+- Classify this as a major security incident involving account compromise, lateral movement, data exfiltration and ransomware activity
 
 ### 2. The story:
 
-- a.price account with password only authentication was used to sign in to NW-IT-07, the IT team's admin server through remote desktop access, row 2. EDR detected the file copy on NW-IT-07 from `\\NW-FS-02\HR`, row 6. And it used a proxy server to upload the copied file 4.2 GB to external storage which EDR did not record any event, rows 7 & 8. And ran a powershell command ‘vssadmin delete shadows /all /quiet’ to delete all volumes shadow copies on the system without prompts or confirmation message, row 9. Then deletes the FS-02-Nightly backup job and set retention to 0 day so that the system does not retain any backup then locked all files in the `\\Billing’ folder so no one can interact or modify those files.
+- a.price account with password only authentication was used to sign in to NW-IT-07, the IT team's admin server through remote desktop access, row 2. EDR detected the file copied on NW-IT-07 from `\\NW-FS-02\HR`, row 6. And it used a proxy server to upload the copied file 4.2 GB to external storage which EDR did not record any event, rows 7 & 8. And ran a powershell command ‘vssadmin delete shadows /all /quiet’ to delete all volumes shadow copies on the system without prompts or confirmation message, row 9. Then deletes the FS-02-Nightly backup job and set retention to 0 day so that the system does not retain any backup then locked all files in the `\\Billing’ folder so no one can interact or modify those files.
 - Two rows that have nothing to do with this are rows 1, and 11 and not associated because they are row 1 was normal backup and row 11 was normal windows update.
 
 ### 3. The containment in order in next 15 minutes:
