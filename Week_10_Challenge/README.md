@@ -37,7 +37,7 @@ You're the on-call analyst. 𝐈𝐭'𝐬 𝟎𝟐:𝟐𝟎 𝐆𝐌𝐓 𝐨�
 ## Deliverables:
 
 ### 1. Verdict:
-- The VPN log shows a.price account login from unknown place, this indicated account take over either brute-force attack because it is password only and has no MFA
+- The VPN log shows a.price account login from unknown place, this indicated account take over either brute-force attack because it is password only authentication and has no MFA
 - And evidence from row 5 shows the first Monday night of each month schedule job file backup was copied and a.price account logged in
 - I would classify this as a major security incident involving account compromise, lateral movement, data exfiltration and ransomware activity
 
