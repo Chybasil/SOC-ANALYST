@@ -73,4 +73,6 @@ You're the on-call analyst. 𝐈𝐭'𝐬 𝟎𝟐:𝟐𝟎 𝐆𝐌𝐓 𝐨�
 
 -	The attacker went for backups before encryption to make recovery difficult
 
+#
+
 ## Northwind Health, its staff, clinics, vendors, domains, IP addresses and vulnerability IDs are fictional and used for training only
