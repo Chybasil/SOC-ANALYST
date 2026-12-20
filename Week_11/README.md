@@ -1,6 +1,6 @@
 # Week_11 - SOC CAPSTONE
 
-### You're the analyst on shift at a 200-person company (fictional). At 23:40 on Friday you pick up the events below from one finance workstation, FIN-WS-07
+### SOC analyst on shift at a 200-person company (fictional). At 23:40 on Friday picked up the events below from one finance workstation, FIN-WS-07
 
 CONTEXT
 ```
