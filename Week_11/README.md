@@ -49,11 +49,11 @@ Status: Active, needs immediate containment
 
 ### Deliverable 4
 
-| N/C |	What we do not yet | How to find out |
+| S/N |	What we do not yet | How to find out |
 |-----|-----|-----|
-| The exact content of C:\Users\Public\upd.ps1 | isolate the host and investigate the file |
-|	Whether any data was accessed or exfiltrated |	review file-access logs, browser history, and the volume of data sent to 198.51.100.23 |
-|	Lateral movement |	Check new accounts creations and any script creation |
+| 1 | The exact content of C:\Users\Public\upd.ps1 | isolate the host and investigate the file |
+| 2 | Whether any data was accessed or exfiltrated |	review file-access logs, browser history, and the volume of data sent to 198.51.100.23 |
+| 3 | Lateral movement |	Check new accounts creations and any script creation |
 		
 ### Deliverable 5 - Containment steps (in order)
 
